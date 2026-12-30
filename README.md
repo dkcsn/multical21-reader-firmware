@@ -14,6 +14,16 @@ Keywords: Kamstrup Multical 21, Multical21, wireless M-Bus, wM-Bus, CC1101,
 ESP8266, D1 mini, D1 mini Lite, ESP32, water meter, Home Assistant, MQTT,
 Fibaro Home Center, OTA firmware, captive portal, water usage graphs.
 
+## ESP32-S2 preview
+
+[Explore the RC2 interface and migration guide](docs/rc2.md) · [Settings and Telnet](docs/rc2.md#settings-and-telnet) · [Radio diagnostics](docs/rc2.md#radio-diagnostics) · [JSON API](docs/rc2.md#json-api)
+
+This is a documentation preview of a private LOLIN S2 Mini build.
+The screenshots use fictional data. The build instructions and binaries
+below cover the public firmware. RC2 source and binaries are not included.
+
+[![RC2 dashboard with daily consumption, flow and receiver status](docs/screenshots/status.png)](docs/rc2.md)
+
 ## Highlights
 
 - AMS-style dashboard with status top bar, live RX/radio/NTP/MQTT indicators,
@@ -47,7 +57,7 @@ The default PlatformIO environment is `esp8266_lite`, because that is the known
 working D1 mini Lite target with 1 MB flash. Use the matching firmware binary
 for your board.
 
-## Screenshots
+## Classic interface screenshots
 <img width="1242" height="1207" alt="image" src="https://github.com/user-attachments/assets/c2f1ce47-d7eb-49d1-b4c0-c27d660cb772" />
 
 
