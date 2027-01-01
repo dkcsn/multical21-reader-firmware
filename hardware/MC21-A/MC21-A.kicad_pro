@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "filename": "MC21-A.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.15,
+        "min_track_width": 0.15,
+        "min_hole_clearance": 0.22,
+        "min_through_hole_diameter": 0.2,
+        "min_copper_edge_clearance": 0.3,
+        "min_via_diameter": 0.55,
+        "min_via_annular_width": 0.13,
+        "min_silk_clearance": 0.1,
+        "min_text_height": 1,
+        "min_text_thickness": 0.15
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.15,
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      }
+    ]
+  }
+}

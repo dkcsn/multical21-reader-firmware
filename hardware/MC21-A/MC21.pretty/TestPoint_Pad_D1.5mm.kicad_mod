@@ -1,0 +1,1 @@
+(footprint "TestPoint_Pad_D1.5mm"(version 20260101)(generator "pcbnew")(layer "F.Cu")(attr exclude_from_pos_files exclude_from_bom) (fp_circle (center 0 0) (end 1.25 0) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd")) (pad "1" smd circle (at 0 0) (size 1.5 1.5) (layers "F.Cu" "F.Mask")))

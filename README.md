@@ -14,6 +14,14 @@ Keywords: Kamstrup Multical 21, Multical21, wireless M-Bus, wM-Bus, CC1101,
 ESP8266, D1 mini, D1 mini Lite, ESP32, water meter, Home Assistant, MQTT,
 Fibaro Home Center, OTA firmware, captive portal, water usage graphs.
 
+## MC21-A hardware prototype
+
+[KiCad project, Gerbers, assembly guide and printable case](hardware/MC21-A/)
+
+The two-layer ESP32-S3 receiver has an onboard 868 MHz antenna, USB-C and a hardware reset button. CAD checks passed. Physical testing and the S3 firmware port are pending. Use the existing S2 images only on their supported boards.
+
+[![MC21-A PCB render](hardware/MC21-A/images/iso.png)](hardware/MC21-A/)
+
 ## ESP32-S2 preview
 
 [Explore the RC2 interface and migration guide](docs/rc2.md) · [Settings and Telnet](docs/rc2.md#settings-and-telnet) · [Radio diagnostics](docs/rc2.md#radio-diagnostics) · [JSON API](docs/rc2.md#json-api)

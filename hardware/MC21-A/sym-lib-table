@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "MC21") (type "KiCad") (uri "${KIPRJMOD}/MC21.kicad_sym") (options "") (descr "Multical 21 components"))
+)
